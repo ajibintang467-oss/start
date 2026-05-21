@@ -1,0 +1,36 @@
+body{
+    font-style: arial;
+    background-color: rgb(227, 237, 245);
+}
+
+nav ul li{
+    background-color: rgb(26, 97, 61);
+    font-size: large;
+}
+
+nav p{
+    background-color: rgb(53, 26, 97);
+font-size: large;
+}
+
+h2{
+    color: rgb(20, 223, 54);
+    background-color: blueviolet;
+    text-align: center;
+}
+h1{
+    color: blue;
+    text-align: center;
+    background-color: black;
+}
+
+h3{
+    color: blueviolet;
+    text-align: center;
+    background-color: blue;
+}
+
+div{
+    color: blue;
+    background-color: red
+}
